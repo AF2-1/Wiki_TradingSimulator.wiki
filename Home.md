@@ -1,8 +1,38 @@
-- TradingSimulator Engine Flowchart
-  - simulator engine flowchart
-  - analysis engine flowchart
+# TradingSimulator Docs
+## Motivation
+1. **TradingSimulator** 엔진의 **Flowchart**, **Architecture**를 정리하였고 해당 프로젝트를 진행하기 위해 알아야 할 필수적인 내용을 정리한 Wiki입니다.
+2. **RoboAdvisor**에서 Asset Allocation 외에 **Trading**을 추가하여 User가 직접 다양한 Tool을 활용하여 투자 전략을 만들 수 있는 **Total Service**를 제공하고자 합니다.
 
 
-- TradingSimulator Engine Architecture
-  - simulator engine architecture
-  - analysis engine architecture
+<div align="center"><br></div>
+
+## Contents
+### User Guide
+  1. Internal User Quick Start
+  2. External User Quick Start
+
+<div align="center"><br></div>
+
+### Engine Flowchart
+  1. Simulator Engine Flowchart
+  2. Analysis Engine Flowchart
+
+<div align="center"><br></div>
+
+### Engine Architecture
+  1. Simulator Engine Schema 
+  2. Analysis Engine Schema
+
+<div align="center"><br></div>
+
+### DB Architecture
+  1. Engine DB Schema
+  2. Backend DB Schema
+
+<div align="center"><br></div>
+
+### API
+  1. Engine API Spec
+  2. Engine API Flowchart
+  3. API Visualization
+
