@@ -1,7 +1,8 @@
 # 1. Trading Simulation Flow
 ## Flow
- - (1) TS Input -> (2) TS Loading -> (3) Save TS Result -> (4) Show Result
- - Front -> Backend -> Engine -> Backend  / Engine -> Backend -> Front
+ - **Screen Flow** : (1) TS Input -> (2) TS Loading -> (3) Save TS Result -> (4) Show Result
+ - **API Flow** : Front -> Backend -> Engine -> Backend  / Engine -> Backend -> Front  
+   - Ref : [API Flowchart](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Engine-API-Flowchart)
 ## (1) TS Input
   - ![image](https://user-images.githubusercontent.com/35058063/168946314-4b4b58b0-c585-43f5-bf6b-5bb5f6fbd28e.png)
 ### Details
@@ -25,8 +26,9 @@
 
 # 2. Analysis of TS Result
 ## Flow
- - (1) '자세히' Click -> (2) Tab Click -> (3) Show Tab Result 
- - Front <-> Backend
+ - **Screen Flow** : (1) '자세히' Click -> (2) Tab Click -> (3) Show Tab Result 
+ - **API Flow** : Front <-> Backend
+   - Ref : [API Flowchart](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Engine-API-Flowchart)
 ## Init page
   - ![image](https://user-images.githubusercontent.com/35058063/168951766-38673d08-4ed5-4ef7-a75b-4fec074a3eb9.png)
 ## (1) Tab1 : 입력 정보
