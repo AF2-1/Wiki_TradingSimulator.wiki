@@ -37,7 +37,7 @@
 
 
 ## 2. ts_history collections
-> ![image](https://user-images.githubusercontent.com/35058063/168962798-b2835aae-c55b-4b7b-8e4f-f864cb28683c.png)
+> ![image](https://user-images.githubusercontent.com/35058063/168995682-e5795d2f-b6e3-4e80-b262-d9c082dfb788.png)
   - Collections : customer, order_tx, accounting_per_day, portfolio 
 ### (1) Collection : customer, order_tx, accounting_per_day, portfolio  공통 부분
 > ![image](https://user-images.githubusercontent.com/35058063/168963859-1dc9d288-1e0c-411f-b82e-64836ce2d811.png)
