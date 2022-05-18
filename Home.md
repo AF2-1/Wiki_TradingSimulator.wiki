@@ -20,12 +20,12 @@
 <div align="center"><br></div>
 
 ### Engine Architecture
-  1. Simulator Engine Schema 
-  2. Analysis Engine Schema
+  1. Simulator Engine Architecture
+  2. Analysis Engine Architecture
 
 <div align="center"><br></div>
 
-### DB Architecture
+### DB Schema
   1. Engine DB Schema
   2. Backend DB Schema
 
