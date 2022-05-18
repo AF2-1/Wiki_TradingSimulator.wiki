@@ -10,7 +10,9 @@
   > ![image](https://user-images.githubusercontent.com/35058063/168961904-304b1da7-cb9a-4746-911e-9b0b86ebbe23.png)
 
 <div align="center"><br></div>
+
 ----
+
 <div align="center"><br></div>
 
 # Schema
@@ -24,9 +26,13 @@
 > ![image](https://user-images.githubusercontent.com/35058063/168963646-f3b09088-caad-4ff2-a5a7-1695cf5ad59f.png)
   - info : [info details](https://www.notion.so/info-128c314cf4ea479f909b55b3c41c9a29)
 ### (3) Collection : Financial_TS
+> 예정
+
 
 <div align="center"><br></div>
+
 ----
+
 <div align="center"><br></div>
 
 
