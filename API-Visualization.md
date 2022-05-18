@@ -16,6 +16,13 @@
   - ![image](https://user-images.githubusercontent.com/35058063/168954944-26e4a928-251a-4839-9b9d-9e0463faf69a.png)
     - 자산배분의 요약 부분은 팝업으로 결과 보여줌
     - 트레이딩에서 요약 부분은 **참고**의 내용 중 일부를 보여줄 예정이고 팝업으로 하거나 아니면 페이지로 하거나 선택 @dohyungkim
+
+---------
+
+<div align="center"><br></div>
+<div align="center"><br></div>
+
+
 # 2. Analysis of TS Result
 ## Flow
  - (1) '자세히' Click -> (2) Tab Click -> (3) Show Tab Result 
@@ -38,5 +45,9 @@
 ## (4) Tab4 : 거래내역
   -  ![image](https://user-images.githubusercontent.com/35058063/168953266-f738b480-6273-4cc1-b932-c74284d9626e.png)
 
+---------
+
+<div align="center"><br></div>
+<div align="center"><br></div>
 
 # 3. Screener (예정)
