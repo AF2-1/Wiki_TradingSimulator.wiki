@@ -16,7 +16,7 @@
 
 ### Architecture
   1. [TS Engine Architecture](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Simulator-Engine-Architecture)
-  2. [AA Engine Architecture]
+  2. [AA Engine Architecture](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/AA-Engine-Architecture)
   3. [Backend Architecture](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Backend-Architecture)
 
 <div align="center"><br></div>
