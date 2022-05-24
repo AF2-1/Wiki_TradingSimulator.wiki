@@ -9,10 +9,11 @@
 ## Depth 1
 ![image](https://user-images.githubusercontent.com/35058063/169937292-5582adab-5005-44cd-a7e7-3e6434fbf626.png)
 - **Ref** : [Architecture Repository](https://app.diagrams.net/#G1eltoVl90LJDsXUebBo6Gap0RHzWcmA31)
-- **Dataloader** : DB에 있는 데이터 형태에서 Engine에서 처리하기 수월한 형태로 preprocessing 작업 진행
-- **Trade** : 매수/매도 조건을 검토해서 '주문 여부'를 결정함
-- **Order** : '주문'하기로 결정된 주식을 대상으로 Rule에 따른 '주문 가격'을 전달함
-- **Agent** : '주문 가격'을 바탕으로 '체결 여부' 판단해 나가면서 account update 및 engine log stacking 진행
+- **Simulator Part**
+  - **Dataloader** : DB에 있는 데이터 형태에서 Engine에서 처리하기 수월한 형태로 preprocessing 작업 진행
+  - **Trade** : 매수/매도 조건을 검토해서 '주문 여부'를 결정함
+  - **Order** : '주문'하기로 결정된 주식을 대상으로 Rule에 따른 '주문 가격'을 전달함
+  - **Agent** : '주문 가격'을 바탕으로 '체결 여부' 판단해 나가면서 account update 및 engine log stacking 진행
 
 ## 참고
 ### Directory Structure
