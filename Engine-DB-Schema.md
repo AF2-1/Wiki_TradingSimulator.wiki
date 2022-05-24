@@ -1,7 +1,7 @@
 # SPEC
 - ip(host) : `192.168.153.49`
 - port : `27017`
-- database : `tmaxrobo`
+- user : `tmaxrobo`
 - password  : `tmaxrobo1234`
 - DB Instances
   > ![image](https://user-images.githubusercontent.com/35058063/168961742-906473e9-0d64-4e10-9805-a85b9a6101f7.png)
