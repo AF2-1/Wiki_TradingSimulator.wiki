@@ -15,26 +15,26 @@
 <div align="center"><br></div>
 
 ### Architecture
-  1. [TradingSimulator Engine Architecture](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Simulator-Engine-Architecture)
-  2. [AssetAllocation Engine Architecture]
+  1. [TS Engine Architecture](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Simulator-Engine-Architecture)
+  2. [AA Engine Architecture]
   3. [Backend Architecture]
 
 <div align="center"><br></div>
 
 ### Flowchart
-  1. [TradingSimulator Engine Flowchart](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Simulator-Engine-Flowchart)
-  2. [AssetAllocation Engine Flowchart]
+  1. [TS Engine Flowchart](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Simulator-Engine-Flowchart)
+  2. [AA Engine Flowchart]
 
 <div align="center"><br></div>
 
 ### DB
-  1. [Engine DB Schema](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Engine-DB-Schema)
+  1. [TS Engine DB Schema](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Engine-DB-Schema)
   2. [Backend DB Schema](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Backend-DB-Schema)
 
 <div align="center"><br></div>
 
 ### API
-  1. [TradingSimulator Engine API Spec](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Engine-API-Spec)
-  2. [TradingSimulator API Flowchart](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Engine-API-Flowchart)
-  3. [TradingSimulator API Visualization](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/API-Visualization)
+  1. [TS Engine API Spec](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Engine-API-Spec)
+  2. [TS Engine API Flowchart](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Engine-API-Flowchart)
+  3. [TS Engine API Visualization](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/API-Visualization)
 
