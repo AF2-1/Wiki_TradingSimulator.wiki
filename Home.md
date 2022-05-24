@@ -34,7 +34,7 @@
 <div align="center"><br></div>
 
 ### API
-  1. [TS Engine API Spec](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Engine-API-Spec)
+  1. [TS Engine API Spec](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/TS-Engine-API-Spec)
   2. [TS Engine API Flowchart](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Engine-API-Flowchart)
   3. [TS Engine API Visualization](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/API-Visualization)
 
