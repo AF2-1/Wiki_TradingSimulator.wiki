@@ -1,5 +1,5 @@
 # Overview
-- Deomo Service : [Service Link](http://robo.tmax.co.kr/)
+- Demo Service : [Link](http://robo.tmax.co.kr/)
 
 ## Github Repos
 - Frontend : [Frontend](https://github.com/AF2-1/RA_Frontend_React)
