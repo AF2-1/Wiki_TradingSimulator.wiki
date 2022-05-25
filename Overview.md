@@ -13,6 +13,7 @@
 - [Backend](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Backend-Architecture)
 - [AssetAllocation Engine](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/AA-Engine-Architecture)
 - [TradingSimulator Engine](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Simulator-Engine-Architecture)
+- [Architecture Repository](https://app.diagrams.net/#G1eltoVl90LJDsXUebBo6Gap0RHzWcmA31)
 ### DB
 - [Simul DB](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Engine-DB-Schema)
 - [Back DB](https://github.com/AF2-1/Wiki_TradingSimulator/wiki/Backend-DB-Schema)
