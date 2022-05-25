@@ -26,19 +26,14 @@
 │   ├── utils.py
 │   ├── __init__.py
 │   └── __pycache__
-│       ├── engine.cpython-38.pyc
-│       └── __init__.cpython-38.pyc
 ├── app
 │   ├── app.py
 │   ├── request.json
 │   └── __pycache__
-│       └── app.cpython-38.pyc
 ├── dataloader
 │   ├── mongo_dataloader.py
 │   ├── mongo_server.py
 │   └── __pycache__
-│       ├── mongo_dataloader.cpython-38.pyc
-│       └── mongo_server.cpython-38.pyc
 ├── logs
 │   ├── config.py
 │   ├── handler.py
@@ -48,9 +43,6 @@
 │   │   └── trade.log
 │   ├── logger.py
 │   └── __pycache__
-│       ├── config.cpython-38.pyc
-│       ├── handler.cpython-38.pyc
-│       └── logger.cpython-38.pyc
 ├── requirements
 │   ├── requirements_220406.txt
 │   ├── requirements_220412.txt
@@ -63,10 +55,6 @@
 │   │   ├── order.py
 │   │   ├── trade.py
 │   │   └── __pycache__
-│   │       ├── agent.cpython-38.pyc
-│   │       ├── config.cpython-38.pyc
-│   │       ├── order.cpython-38.pyc
-│   │       └── trade.cpython-38.pyc
 │   ├── cfg
 │   │   ├── agent_config.json
 │   │   ├── info_config.json
@@ -75,8 +63,6 @@
 │   ├── engine.py
 │   ├── utils.py
 │   └── __pycache__
-│       ├── engine.cpython-38.pyc
-│       └── utils.cpython-38.pyc
 ├── test
 │   ├── analysis_test.py
 │   ├── cal_logic_test.py
